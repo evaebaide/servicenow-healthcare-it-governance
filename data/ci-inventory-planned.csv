@@ -1,0 +1,4 @@
+name,class,initial_owner,initial_support_group,target_owner,target_support_group,status
+LAB-HC-EHR,Business Application,Morgan Lab,LAB-HC IT Support,Morgan Lab,LAB-HC IT Support,Planned
+LAB-HC-Patient-Portal,Business Application,,LAB-HC IT Support,Jordan Lab,LAB-HC IT Support,Planned
+LAB-HC-Clinical-DB,Database,,,Taylor Lab,LAB-HC IT Support,Planned
