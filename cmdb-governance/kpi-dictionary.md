@@ -41,8 +41,29 @@ owners and support teams.
 
 ## Measurement Method
 
-Results are calculated using ServiceNow configuration item
-list filters and manually calculated percentages.
+Governance performance was measured using the
+ServiceNow Configuration Item table [cmdb_ci].
+
+The assessment was restricted to configuration
+items with names beginning with LAB-HC-.
+
+The following list filters were used:
+
+1. Total in-scope configuration items.
+2. Configuration items with assigned owners.
+3. Configuration items without assigned owners.
+4. Configuration items with assigned support groups.
+5. Configuration items without assigned support groups.
+
+Baseline measurements were recorded before remediation.
+
+The same filters were executed again after remediation
+to validate data quality improvements.
+
+Governance percentages were calculated manually.
+
+Platform Analytics dashboard development is
+in progress.
 
 ## Limitations
 
