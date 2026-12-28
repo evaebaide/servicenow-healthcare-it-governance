@@ -1,5 +1,16 @@
 # PDI configuration guide
-Status: Planned; execute in your own PDI with synthetic records only.
+
+## Implementation Status
+
+| Component | Status |
+|---|---|
+| Reference records configuration | Completed |
+| Healthcare CI configuration | Completed |
+| Baseline governance assessment | Completed |
+| Manual remediation | Completed |
+| Functional validation | Completed |
+| Platform Analytics dashboard | In Progress |
+| Public portfolio release | Pending |
 
 ## 1. Create reference records
 All navigator: sys_user.list > New. Create Morgan Lab (lab.hc.morgan), Jordan Lab (lab.hc.jordan), Taylor Lab (lab.hc.taylor). Keep active, no unnecessary roles, no real emails or credentials. Submit each.
@@ -10,6 +21,28 @@ All navigator: cmdb_ci_business_app.list > New. Create LAB-HC-EHR with Owned by 
 All navigator: cmdb_ci_database.list > New. Create LAB-HC-Clinical-DB with blank owner and group. Enter synthetic descriptive values if required.
 See data/ci-inventory-planned.csv for reference; it is not an import-ready transform set.
 If a field is hidden, use Configure > Form Layout when available and add the existing field. If a field is mandatory or unavailable, do not disable validations or invent duplicate fields: document the limitation and ask for guidance. Core UI creation does not establish IRE-based identification validation.
+
+### Configuration Notes
+
+During the Business Application configuration,
+ServiceNow Form Builder was used to add existing
+ownership and support group fields to the form.
+
+The following field mappings were verified:
+
+| Display Label | Technical Field Name |
+|---|---|
+| Name | name |
+| Business owner | owned_by |
+| Description | short_description |
+| Support group | support_group |
+
+The Business Application class displays the owned_by
+field as Business owner and the short_description
+field as Description.
+
+Additional duplicate ownership and description
+fields were not required.
 
 ## 3. Baseline
 All navigator: cmdb_ci.list. Filter Name starts with LAB-HC-. Run. Expect 3 records. Personalize columns: Name, Class, Owned by, Support group, Updated.
