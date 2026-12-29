@@ -24,31 +24,6 @@ defined governance requirements.
 | TC-005 | No missing support groups after remediation | Zero records identified | Pass |
 | TC-006 | Ownership and group completeness reach 100% | Both KPIs reached 100% | Pass |
 
-## Validation Summary
-
-- Total test cases: 6
-- Passed: 6
-- Failed: 0
-- Not Run: 0
-
-## Acceptance Criteria
-
-- Three synthetic healthcare CIs are available.
-- Missing ownership information can be detected.
-- Missing support group information can be detected.
-- Governance deficiencies can be corrected.
-- Post-remediation results can be validated.
-
-## Testing Scope and Limitations
-
-Testing was performed independently in a ServiceNow PDI.
-This represents functional validation against business
-acceptance criteria, not independent customer UAT approval
-or production deployment authorization.
-
-Platform Analytics and automated remediation will be
-tested in subsequent project releases.
-
 ## Platform Analytics Functional Testing
 
 | Test ID | Test Scenario | Expected Result | Actual Result | Status |
@@ -65,8 +40,45 @@ tested in subsequent project releases.
 | PA-010 | Select both CI classes | 3 CIs | 3 CIs | Pass |
 | PA-011 | Calculated percentage indicators | 100% | Not implemented | Not Run |
 
-## Testing Limitations
+## Validation Summary
+
+| Test Category | Total | Passed | Failed | Not Run |
+|---|---:|---:|---:|---:|
+| CMDB Governance | 6 | 6 | 0 | 0 |
+| Platform Analytics | 11 | 10 | 0 | 1 |
+| Total | 17 | 16 | 0 | 1 |
+
+- Executed test cases: 16
+- Passed test cases: 16
+- Failed test cases: 0
+- Test cases not run: 1
+- Pass rate of executed tests: 100%
+
+## Acceptance Criteria
+
+- Three synthetic healthcare CIs are available.
+- Missing ownership information can be detected.
+- Missing support group information can be detected.
+- Governance deficiencies can be corrected.
+- Post-remediation results can be validated.
+
+## Testing Scope and Limitations
 
 Functional testing was performed independently in a
-ServiceNow Personal Developer Instance using synthetic data.
-This does not constitute independent enterprise UAT sign-off.
+ServiceNow Personal Developer Instance using three
+synthetic healthcare configuration items.
+
+Testing covered CMDB configuration, governance deficiency
+identification, manual remediation, CI classification,
+live dashboard visualizations, and dynamic class filtering.
+
+Percentage-based governance KPIs were manually calculated
+and validated against live dashboard counts.
+
+Performance Analytics formula indicators, historical KPI
+collection, automated remediation, and advanced compliance
+workflows are planned for subsequent releases.
+
+This testing does not constitute independent enterprise
+UAT sign-off, production deployment approval, or
+certification of regulatory compliance.
