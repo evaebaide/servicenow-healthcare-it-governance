@@ -53,8 +53,6 @@ The proof of concept includes:
 
 ## Implementation Status
 
-## Implementation Status
-
 | Version | Component | Status |
 |---|---|---|
 | v0.1 | CMDB Governance MVP | Completed |
@@ -157,6 +155,7 @@ missing support groups, and a CI classification deficiency.
 
 - [Database Filter Validation](screenshots/09-dashboard-filter-database.png)
 - [Business Application Filter Validation](screenshots/10-dashboard-filter-business-application.png)
+- [Multi-Select Filter Validation](screenshots/11-dashboard-filter-multi-select.png)
 
 ### CMDB Remediation Evidence
 
