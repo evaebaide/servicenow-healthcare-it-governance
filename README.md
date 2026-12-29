@@ -180,8 +180,6 @@ implementation or certification of regulatory compliance.
 
 ## Author
 
-## Author
-
 **Eva Okhankhuele, D.Eng.**
 
 Doctor of Engineering in Cybersecurity Analytics
