@@ -207,7 +207,7 @@ Doctor of Engineering in Cybersecurity Analytics
 
 ### ServiceNow Career Journey Credentials
 
-- Associate AI Administrator
+- Associate AI System Administrator
 
 ### Additional Credentials
 
