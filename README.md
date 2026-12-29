@@ -180,6 +180,27 @@ implementation or certification of regulatory compliance.
 
 ## Author
 
-Eva Okhankhuele, D.Eng.
+## Author
 
-ServiceNow CSA | ITIL 4 Foundation | Security+
+**Eva Okhankhuele, D.Eng.**
+
+Doctor of Engineering in Cybersecurity Analytics
+
+### Professional Certifications
+
+- ServiceNow Certified System Administrator (CSA)
+- ITIL 4 Foundation
+- CompTIA Security+
+
+### ServiceNow Micro-Certifications
+
+- Configure the CMDB
+- CMDB Health
+- Flow Designer
+- Executive Micro-Certification - Agentic AI
+
+### Professional Expertise
+
+ServiceNow | IT Governance | Business Process Consulting |
+Cybersecurity Analytics | Risk & Compliance |
+Workflow Automation | Technology Enablement
