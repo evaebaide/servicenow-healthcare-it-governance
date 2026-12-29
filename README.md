@@ -197,8 +197,16 @@ Doctor of Engineering in Cybersecurity Analytics
 - Flow Designer
 - Executive Micro-Certification - Agentic AI
 
+### ServiceNow Career Journey Credentials
+
+- Associate AI Administrator
+
+### Additional Credentials
+
+- IT Audit & GRC Certificate
+- Data Analytics & Visualization Certificate
+
 ### Professional Expertise
 
-ServiceNow | IT Governance | Business Process Consulting |
-Cybersecurity Analytics | Risk & Compliance |
-Workflow Automation | Technology Enablement
+ServiceNow • IT Governance • Business Process Consulting •
+Cybersecurity Analytics • GRC • Intelligent Automation
