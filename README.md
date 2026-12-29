@@ -142,18 +142,27 @@ individually or collectively.
 
 ## Implementation Evidence
 
-### CMDB Governance Dashboard - Before Remediation
+### CMDB Governance Dashboard - Initial Governance Deficiencies
 
-![Baseline Governance Dashboard](screenshots/07-cmdb-governance-dashboard-before.png)
+The initial dashboard identified missing CI owners,
+missing support groups, and a CI classification deficiency.
+
+![Initial Governance Assessment](screenshots/07-dashboard-ci-classification-issue.png)
 
 ### CMDB Governance Dashboard - After Remediation
 
 ![Post-Remediation Governance Dashboard](screenshots/08-cmdb-governance-dashboard-after.png)
 
-### Dynamic Dashboard Filtering
+### Interactive Dashboard Validation
 
 - [Database Filter Validation](screenshots/09-dashboard-filter-database.png)
 - [Business Application Filter Validation](screenshots/10-dashboard-filter-business-application.png)
+
+### CMDB Remediation Evidence
+
+- [Patient Portal Remediation](screenshots/04-patient-portal-remediation.png)
+- [Clinical Database Remediation](screenshots/05-clinical-database-remediation.png)
+- [Final CMDB Inventory](screenshots/06-cmdb-inventory-after.png)
 
 [View All Implementation Screenshots](screenshots/)
 
