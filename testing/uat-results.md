@@ -48,3 +48,25 @@ or production deployment authorization.
 
 Platform Analytics and automated remediation will be
 tested in subsequent project releases.
+
+## Platform Analytics Functional Testing
+
+| Test ID | Test Scenario | Expected Result | Actual Result | Status |
+|---|---|---|---|---|
+| PA-001 | Display total healthcare CIs | 3 | 3 | Pass |
+| PA-002 | Display assigned CI owners after remediation | 3 | 3 | Pass |
+| PA-003 | Display missing CI owners | 0 | 0 | Pass |
+| PA-004 | Display assigned support groups | 3 | 3 | Pass |
+| PA-005 | Display missing support groups | 0 | 0 | Pass |
+| PA-006 | Validate CI class distribution | 2 Business Applications, 1 Database | As expected | Pass |
+| PA-007 | Validate CI owner distribution | One CI per owner | As expected | Pass |
+| PA-008 | Filter by Database | 1 CI | 1 CI | Pass |
+| PA-009 | Filter by Business Application | 2 CIs | 2 CIs | Pass |
+| PA-010 | Select both CI classes | 3 CIs | 3 CIs | Pass |
+| PA-011 | Calculated percentage indicators | 100% | Not implemented | Not Run |
+
+## Testing Limitations
+
+Functional testing was performed independently in a
+ServiceNow Personal Developer Instance using synthetic data.
+This does not constitute independent enterprise UAT sign-off.
